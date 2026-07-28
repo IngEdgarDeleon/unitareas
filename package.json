@@ -1,0 +1,20 @@
+{
+  "name": "unitareas",
+  "version": "1.0.0",
+  "description": "UniTareas - Planificador de tareas y estudio para estudiantes universitarios",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.11.5"
+  },
+  "author": "Elian Manuel Rijo Astacio (24-MISN-2-017)",
+  "license": "MIT"
+}

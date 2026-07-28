@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4f46e5" />
+  <title>UniTareas — Tu planificador de estudio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">📚</span>
+        <div>
+          <h1>UniTareas</h1>
+          <p class="tagline">Organiza tu semestre sin estrés</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="stats" id="stats">
+      <div class="stat">
+        <span class="stat-num" id="stat-pendientes">0</span>
+        <span class="stat-label">Pendientes</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="stat-hoy">0</span>
+        <span class="stat-label">Para hoy</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="stat-completadas">0</span>
+        <span class="stat-label">Completadas</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Nueva tarea</h2>
+      <form id="form-tarea">
+        <input type="text" id="titulo" placeholder="Ej. Entregar informe de Cálculo" required maxlength="120" />
+        <div class="row">
+          <input type="text" id="materia" placeholder="Materia (opcional)" maxlength="60" />
+          <select id="prioridad">
+            <option value="baja">Prioridad baja</option>
+            <option value="media" selected>Prioridad media</option>
+            <option value="alta">Prioridad alta</option>
+          </select>
+        </div>
+        <div class="row">
+          <input type="date" id="fecha_limite" />
+          <button type="submit">Agregar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="filtros">
+      <button class="filtro activo" data-filtro="todas">Todas</button>
+      <button class="filtro" data-filtro="pendientes">Pendientes</button>
+      <button class="filtro" data-filtro="completadas">Completadas</button>
+    </section>
+
+    <section id="lista" class="lista"></section>
+
+    <p id="vacio" class="vacio" hidden>Aún no tienes tareas. ¡Agrega la primera! 🎯</p>
+
+    <footer class="pie">
+      <p>UniTareas · Proyecto de Elian Manuel Rijo Astacio · 24-MISN-2-017</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
